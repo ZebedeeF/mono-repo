@@ -3,7 +3,7 @@ Version: 1.0.8
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 344
-Filename: debs/com.minimalse.calendar_1.0.8_iphoneos-arm.deb
+Filename: ./com.minimalse.calendar_1.0.8_iphoneos-arm.deb
 Size: 114588
 MD5sum: 77da5b14d5b146dadc8f18a8c06ce77c
 SHA1: b55c67bcb44749d366ce267e9522f7142c9624f7
@@ -18,7 +18,7 @@ Version: 1.0.5
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 328
-Filename: debs/com.minimalse.clock_1.0.5_iphoneos-arm.deb
+Filename: ./com.minimalse.clock_1.0.5_iphoneos-arm.deb
 Size: 107844
 MD5sum: 32d76a8d8347a7b792accea587e96c7e
 SHA1: 99ca08bf136f66f487300c122d03aab04c936968
@@ -33,7 +33,7 @@ Version: 1.0.11
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 380
-Filename: debs/com.minimalse.maps_1.0.11_iphoneos-arm.deb
+Filename: ./com.minimalse.maps_1.0.11_iphoneos-arm.deb
 Size: 129660
 MD5sum: 2794478e3246c9fca57483bf2a1a02f0
 SHA1: 638b23e552e146a89dcff29bc104ae39e9d92537
@@ -49,7 +49,7 @@ Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 1156
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.minimalse.mono_1.0.84_iphoneos-arm.deb
+Filename: ./com.minimalse.mono_1.0.84_iphoneos-arm.deb
 Size: 413028
 MD5sum: b3bd383df3b9bf6de25e5f494716b695
 SHA1: 7334303fd43bbfdc59da182e3c9719a10f528631
@@ -64,7 +64,7 @@ Version: 1.0.84
 Architecture: iphoneos-arm
 Maintainer: minimalse
 Depends: com.minimalse.mono (>= 1.0.84), com.minimalse.talk, com.minimalse.clock, com.minimalse.calendar, com.minimalse.podcasts, com.minimalse.maps, com.minimalse.notes, com.minimalse.record
-Filename: debs/com.minimalse.mono-everything_1.0.84_iphoneos-arm.deb
+Filename: ./com.minimalse.mono-everything_1.0.84_iphoneos-arm.deb
 Size: 696
 MD5sum: cb224a40f42ab13c0f76a9b3adc18522
 SHA1: bc91e34a9ca060fcf7630924d2f15681eea8e3e5
@@ -80,7 +80,7 @@ Version: 1.1.17
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 468
-Filename: debs/com.minimalse.notes_1.1.17_iphoneos-arm.deb
+Filename: ./com.minimalse.notes_1.1.17_iphoneos-arm.deb
 Size: 172928
 MD5sum: c2fac53daf24e51487e5f0d8099bade4
 SHA1: d4e2c7a7c859acf4576b2526f6c3a08b21fc6140
@@ -95,7 +95,7 @@ Version: 1.1.8
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 416
-Filename: debs/com.minimalse.podcasts_1.1.8_iphoneos-arm.deb
+Filename: ./com.minimalse.podcasts_1.1.8_iphoneos-arm.deb
 Size: 142126
 MD5sum: a339c7c1ce5c558e8b995a4e58cd92bb
 SHA1: ebbd8297ae72d277fb8e806434f60d16cec7200a
@@ -110,7 +110,7 @@ Version: 1.0.13
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 280
-Filename: debs/com.minimalse.record_1.0.13_iphoneos-arm.deb
+Filename: ./com.minimalse.record_1.0.13_iphoneos-arm.deb
 Size: 89660
 MD5sum: 3fa845608c914b75011cd59887b52c7a
 SHA1: d8cc2496971125e4790e9c185107ef22829d0677
@@ -125,7 +125,7 @@ Version: 1.0.20
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 468
-Filename: debs/com.minimalse.talk_1.0.20_iphoneos-arm.deb
+Filename: ./com.minimalse.talk_1.0.20_iphoneos-arm.deb
 Size: 173588
 MD5sum: fbf3bad817a007161a83177c328da96a
 SHA1: b8a2eb0e291839cf25719680e9bc0c274835493d
