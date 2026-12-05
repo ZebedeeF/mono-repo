@@ -1,0 +1,8 @@
+Origin: Mono
+Label: Mono
+Suite: stable
+Version: 1.0
+Codename: mono
+Architectures: iphoneos-arm
+Components: main
+Description: Mono — a supremely minimal iPhone SE. Tap "Mono — everything" to install it all.
