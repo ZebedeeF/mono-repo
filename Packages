@@ -1,74 +1,74 @@
 Package: com.minimalse.calendar
-Version: 1.0.8
+Version: 1.0.9
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 344
-Filename: ./com.minimalse.calendar_1.0.8_iphoneos-arm.deb
-Size: 114588
-MD5sum: 77da5b14d5b146dadc8f18a8c06ce77c
-SHA1: b55c67bcb44749d366ce267e9522f7142c9624f7
-SHA256: 784dff1381246f99b2feafc0930faa86496253fe14e18f9a48a66ff66388e8d8
+Filename: ./com.minimalse.calendar_1.0.9_iphoneos-arm.deb
+Size: 114558
+MD5sum: a9fab2572620da2b45131792fb6851d7
+SHA1: 0397d5190194616f0ceca867961e637c6954a05a
+SHA256: 2265fb4342a0fc71553be2e1b0eb5b79e397865e3f46ecb3492baa89679602eb
 Section: Utilities
 Description: Minimal calendar for Mono. Month grid, year view, search, add. Uses the stock calendars (EventKit).
 Author: you
 Name: Mono calendar
 
 Package: com.minimalse.clock
-Version: 1.0.5
+Version: 1.0.6
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 328
-Filename: ./com.minimalse.clock_1.0.5_iphoneos-arm.deb
-Size: 107844
-MD5sum: 32d76a8d8347a7b792accea587e96c7e
-SHA1: 99ca08bf136f66f487300c122d03aab04c936968
-SHA256: b098320f31441e92eab6efbac1cd0f3e03cede4f49a102ef14ffa87a790a01d0
+Filename: ./com.minimalse.clock_1.0.6_iphoneos-arm.deb
+Size: 107784
+MD5sum: 7e78cdbbf3a5e6324a72ebd9a9049e3e
+SHA1: 999a60e4c57a4f6c5ea1e6a2a737a73e34d486b5
+SHA256: 903fac372f64a0568d1d3f5b19d6515061394a8f13fbbb8326dea8ac8186044d
 Section: Utilities
 Description: Alarm, stopwatch and timer for Mono. Uses stock Clock's alarms and timer, so they ring the same.
 Author: you
 Name: Mono clock
 
 Package: com.minimalse.maps
-Version: 1.0.11
+Version: 1.0.12
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 380
-Filename: ./com.minimalse.maps_1.0.11_iphoneos-arm.deb
-Size: 129660
-MD5sum: 2794478e3246c9fca57483bf2a1a02f0
-SHA1: 638b23e552e146a89dcff29bc104ae39e9d92537
-SHA256: ccb390b31ce061ce4a8393f8a641e2eb7ec3960aad167d3217fbb476d9600d0f
+Filename: ./com.minimalse.maps_1.0.12_iphoneos-arm.deb
+Size: 129582
+MD5sum: 7eaf87c180b4795b35b6cb761936fcc6
+SHA1: 2329637a7412646e1220ff8c685824502c3482bd
+SHA256: adf120572e54d2599ce845b8ea095b18f246a8cdfc964cb41736fc5a2b08d4ed
 Section: Utilities
 Description: Turn-by-turn driving directions for Mono, no map. Full-screen turn tiles, optional auto-swipe.
 Author: you
 Name: Mono maps
 
 Package: com.minimalse.mono
-Version: 1.0.84
+Version: 1.0.89
 Architecture: iphoneos-arm
 Maintainer: you
-Installed-Size: 1156
+Installed-Size: 1188
 Depends: mobilesubstrate, preferenceloader
-Filename: ./com.minimalse.mono_1.0.84_iphoneos-arm.deb
-Size: 413028
-MD5sum: b3bd383df3b9bf6de25e5f494716b695
-SHA1: 7334303fd43bbfdc59da182e3c9719a10f528631
-SHA256: 522ebfca0c60a8fc3edd2629bbab9d9ce64afc042623447872708f3ce0625ed5
+Filename: ./com.minimalse.mono_1.0.89_iphoneos-arm.deb
+Size: 426250
+MD5sum: 7159da5ae720c5ddcf3764bb4f5d9c48
+SHA1: 5f5f399ad3ee6c0ec20e996af0059b57bb3661b7
+SHA256: 17be6bd29213f74c06e20ad1a03bfe90b4e19b280f963f4ece53610f43e9c497
 Section: Tweaks
 Description: Minimal black-and-white home screen: text app list, hidden apps, no dock, no pull-downs.
 Author: you
 Name: Mono
 
 Package: com.minimalse.mono-everything
-Version: 1.0.84
+Version: 1.0.89
 Architecture: iphoneos-arm
 Maintainer: minimalse
-Depends: com.minimalse.mono (>= 1.0.84), com.minimalse.talk, com.minimalse.clock, com.minimalse.calendar, com.minimalse.podcasts, com.minimalse.maps, com.minimalse.notes, com.minimalse.record
-Filename: ./com.minimalse.mono-everything_1.0.84_iphoneos-arm.deb
-Size: 696
-MD5sum: cb224a40f42ab13c0f76a9b3adc18522
-SHA1: bc91e34a9ca060fcf7630924d2f15681eea8e3e5
-SHA256: ecdacce23e2ebb459b653fe5c53d182647fe2460f398a249b13f451c173e9b29
+Depends: com.minimalse.mono (>= 1.0.89), com.minimalse.talk (>= 1.0.23), com.minimalse.clock (>= 1.0.6), com.minimalse.calendar (>= 1.0.9), com.minimalse.podcasts (>= 1.1.9), com.minimalse.maps (>= 1.0.12), com.minimalse.notes (>= 1.1.18), com.minimalse.record (>= 1.0.14)
+Filename: ./com.minimalse.mono-everything_1.0.89_iphoneos-arm.deb
+Size: 718
+MD5sum: c4b08dc94ce3219ad2e9cba38e1d1390
+SHA1: 9e2c01dc70a4b0210b095e3fe1cfad95cce7709d
+SHA256: a4aca7d039adf22f204c78ee5c0b1d11e33e6fb11e97733acd1fb7179cd9edec
 Section: Tweaks
 Priority: optional
 Description: Installs the Mono tweak and every Mono app in one tap (talk, clock, calendar, podcasts, directory, notes, record).
@@ -76,60 +76,60 @@ Author: minimalse
 Name: Mono — everything
 
 Package: com.minimalse.notes
-Version: 1.1.17
+Version: 1.1.18
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 468
-Filename: ./com.minimalse.notes_1.1.17_iphoneos-arm.deb
-Size: 172928
-MD5sum: c2fac53daf24e51487e5f0d8099bade4
-SHA1: d4e2c7a7c859acf4576b2526f6c3a08b21fc6140
-SHA256: f5ad2b704c3e98d3738c8702686b90d0f3f1640a7d030a792d9139eee620efd9
+Filename: ./com.minimalse.notes_1.1.18_iphoneos-arm.deb
+Size: 172920
+MD5sum: 6598de9394f4774183a70b4c48822778
+SHA1: e3d78e1a1e8d84149695ae8414d4e9d22ebed9e5
+SHA256: 8db98a05b1c67ce4aa1c57f29134f88b4d74e914a41dbf3a3b76d7e3b24b11e7
 Section: Utilities
 Description: Minimal notes for Mono on top of stock Notes (iCloud). Reads live; two-way editing through Apple's Notes code behind a switch.
 Author: you
 Name: Mono notes
 
 Package: com.minimalse.podcasts
-Version: 1.1.8
+Version: 1.1.9
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 416
-Filename: ./com.minimalse.podcasts_1.1.8_iphoneos-arm.deb
-Size: 142126
-MD5sum: a339c7c1ce5c558e8b995a4e58cd92bb
-SHA1: ebbd8297ae72d277fb8e806434f60d16cec7200a
-SHA256: 20974877f168ece62294e9baa71ffecee003dc77bbae298723fe7dccd27cbbda
+Filename: ./com.minimalse.podcasts_1.1.9_iphoneos-arm.deb
+Size: 142110
+MD5sum: 4c3c45fb6cf5a7c6d998add4f03f1461
+SHA1: 5ac636f6c13212194e263ff4b5b246c2e39c9891
+SHA256: a68e906dc42d77b6d5d65ffcfd93c610cf7671b4c1057315a02490e587b00ef5
 Section: Utilities
 Description: Minimal podcast player for Mono. Reads the stock Podcasts library (read-only).
 Author: you
 Name: Mono podcasts
 
 Package: com.minimalse.record
-Version: 1.0.13
+Version: 1.0.14
 Architecture: iphoneos-arm
 Maintainer: you
 Installed-Size: 280
-Filename: ./com.minimalse.record_1.0.13_iphoneos-arm.deb
-Size: 89660
-MD5sum: 3fa845608c914b75011cd59887b52c7a
-SHA1: d8cc2496971125e4790e9c185107ef22829d0677
-SHA256: 7d80448ecc1fbc5daf44d241214fc31c6e6d38b9f1e349be46a11d303238650d
+Filename: ./com.minimalse.record_1.0.14_iphoneos-arm.deb
+Size: 89668
+MD5sum: 451e508ffe8035913d07110515135e3e
+SHA1: 4d5bf8c8be0c92ea3069fdc660efe3c94c431578
+SHA256: 2688415cc5ccc6d634ab47ed074336c8af9c49ece27f29459fede41c8dd28239
 Section: Utilities
 Description: Bare-bones voice recorder for Mono. Shares the Voice Memos recordings.
 Author: you
 Name: Mono record
 
 Package: com.minimalse.talk
-Version: 1.0.20
+Version: 1.0.23
 Architecture: iphoneos-arm
 Maintainer: you
-Installed-Size: 468
-Filename: ./com.minimalse.talk_1.0.20_iphoneos-arm.deb
-Size: 173588
-MD5sum: fbf3bad817a007161a83177c328da96a
-SHA1: b8a2eb0e291839cf25719680e9bc0c274835493d
-SHA256: 80be94fa790754c7dcad31ebc5c38fcf7893ea3d3481ff5cdc8bb04d44374a5e
+Installed-Size: 516
+Filename: ./com.minimalse.talk_1.0.23_iphoneos-arm.deb
+Size: 186360
+MD5sum: 3fc3521aaa492a87da33542b3d4e94ab
+SHA1: 5fe4ec0bd9630b93115338d6a9a1cc4e9250d8f6
+SHA256: 176ca45fcc38438d5da06a7cc7a5a5ce9756d132541241f0ca96045fd45373aa
 Section: Utilities
 Description: Calls and texts in one list for Mono. Reads Messages, call history and contacts read-only; sends through the stock compose sheet.
 Author: you
